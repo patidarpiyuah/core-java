@@ -13,11 +13,13 @@ public class TestAutomoblie{
 	A.setcolor("red");
 	A.setspeed(120);
 	A.setmake("T");
-	
+     A.setchangegear(5);
 	
 	System.out.println(A.getcolor());
 	 System.out.println(A.getspeed());
 	  System.out.println(A.getmake());
+	  System.out.println(A.grtGear());
+	 
 	
 	
 }

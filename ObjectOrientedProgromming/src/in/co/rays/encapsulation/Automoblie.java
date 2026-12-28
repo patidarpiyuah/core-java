@@ -6,8 +6,7 @@ public class Automoblie {
 	private String color;
 	private int speed;
 	private String make;
-	
-	
+	private int gear;
 	
 	public String getcolor() {
 		return color ;
@@ -33,6 +32,17 @@ public class Automoblie {
 	public String getmake() {
 		return make;
 	}
+	
+	public void setchangegear(int gear) {
+		this.gear = gear;
+	}
+	
+	public int grtGear() {
+		return gear;
+	}
+	
+	
+	
 
 
 }
