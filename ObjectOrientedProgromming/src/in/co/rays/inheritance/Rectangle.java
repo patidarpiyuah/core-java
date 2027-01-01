@@ -1,0 +1,23 @@
+package in.co.rays.inheritance;
+
+public class Rectangle extends Shape {
+	
+	private int height;
+	private int width;
+	public int getHeight() {
+		return height;
+	}
+	public void setHeight(int height) {
+		this.height = height;
+	}
+	public int getWidth() {
+		return width;
+	}
+	public void setWidth(int width) {
+		this.width = width;
+	}
+	public void area() {
+		System.out.println("Rectangle="+height*width);
+	}
+
+}
